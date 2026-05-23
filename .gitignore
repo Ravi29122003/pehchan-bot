@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data (PII)
+data/*.xlsx
+data/*.xls
+data/*.csv
+
+# Logs and runtime artifacts
+logs/
+*.log
+
+# Excel lock files
+~$*.xlsx
+~$*.xls
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Stray malformed directory from earlier shell glob
+{config,logs,data}/
+
+# Local Claude settings
+.claude/settings.local.json
